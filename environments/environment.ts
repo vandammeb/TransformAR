@@ -1,0 +1,5 @@
+export const environment = {
+  production: true,
+  defaultLocation: [61.05871, 28.18871],
+  radarApiKey: 'prj_live_pk_9d0ccb56941b0edaab1da1076c238b7798b959a1',
+};
