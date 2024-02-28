@@ -2,4 +2,6 @@ export const environment = {
   production: false,
   defaultLocation: [61.05871, 28.18871],
   radarApiKey: 'prj_test_pk_0dcb22f5f028f7d378e12b779fec68868e86b7e3',
+  termsOfUseUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/TermsOfUse',
+  privacyPolicyUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/PrivacyPolicy',
 };
