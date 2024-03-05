@@ -4,6 +4,7 @@ export const environment = {
   radarApiKey: 'prj_live_pk_9d0ccb56941b0edaab1da1076c238b7798b959a1',
   serviceApiUrl: 'https://kartta.lappeenranta.fi/efeedback/api/georeport/6aika',
   serviceApiJurisdictionId: 'citizenapp',
+  weatherApiUrl: 'https://api.streetai.net/open-api/v1/weather/data',
   termsOfUseUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/TermsOfUse',
   privacyPolicyUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/PrivacyPolicy',
 };
