@@ -6,4 +6,5 @@ export const environment = {
   serviceApiJurisdictionId: 'citizenapp',
   termsOfUseUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/TermsOfUse',
   privacyPolicyUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/PrivacyPolicy',
+  feedbackCategorySteps: ['description', 'group', 'serviceCode'] as const,
 };
