@@ -7,5 +7,5 @@ export const environment = {
   weatherApiUrl: 'https://api.streetai.net/open-api/v1/weather/data',
   termsOfUseUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/TermsOfUse',
   privacyPolicyUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/PrivacyPolicy',
-  feedbackCategorySteps: ['description', 'group', 'serviceCode'] as const,
+  feedbackCategoryLevels: ['group', 'description', 'service_code'] as const,
 };
