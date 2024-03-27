@@ -8,4 +8,5 @@ export const environment = {
   termsOfUseUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/TermsOfUse',
   privacyPolicyUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/PrivacyPolicy',
   feedbackCategoryLevels: ['group', 'description', 'service_code'] as const,
+  locale: 'en',
 };
