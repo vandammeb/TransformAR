@@ -11,7 +11,7 @@
     "prebuild": "npm run theme; npm run generate-icons",
     "build": "ng build",
     "test": "jest",
-    "test:ci": "npm run generate-icons; jest --runInBand --ci --collect-coverage",
+    "test:ci": "npm run generate-icons; jest --maxWorkers=2 --ci --collect-coverage",
     "lint": "npm run lint:ts && npm run lint:styles",
     "lint:ts": "ng lint",
     "lint:styles": "stylelint \"app/**/*.scss\"",
