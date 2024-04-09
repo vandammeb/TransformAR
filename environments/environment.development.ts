@@ -7,6 +7,7 @@ export const environment = {
   serviceApiJurisdictionId: 'citizenapp',
   streetAiApiUrl: 'https://external.streetai.net/api/v1',
   streetAiApiJurisdictionId: 'lappeenranta',
+  serviceApiApiKey: 'agnXukGsFvC49nEHZEIEH0XRVcnIvPdd',
   termsOfUseUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/TermsOfUse',
   privacyPolicyUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/PrivacyPolicy',
   feedbackCategoryLevels: ['group', 'description', 'service_code'] as const,
