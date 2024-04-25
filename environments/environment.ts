@@ -11,6 +11,7 @@ export const environment = {
   serviceApiJurisdictionId: 'citizenapp',
   serviceApiUrl: 'https://kartta.lappeenranta.fi/efeedback/api/georeport/6aika',
   streetAiApiJurisdictionId: 'lappeenranta',
+  streetAiApiKey: 'MqWGlachcv7qXUuaxa69Y3mR0dI5E7fna0YHURQY',
   streetAiApiUrl: 'https://external.streetai.net/api/v1',
   termsOfUseUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/TermsOfUse',
 };
