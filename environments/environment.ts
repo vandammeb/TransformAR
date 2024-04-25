@@ -2,7 +2,6 @@ export const environment = {
   countryCode: 'FI',
   defaultLocation: [61.05871, 28.18871],
   feedbackCategoryLevels: ['group', 'description', 'service_code'] as const,
-  locale: 'en',
   privacyPolicyUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/PrivacyPolicy',
   production: true,
   radarApiKey: 'prj_live_pk_9d0ccb56941b0edaab1da1076c238b7798b959a1',
