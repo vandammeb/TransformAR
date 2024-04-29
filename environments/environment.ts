@@ -3,7 +3,6 @@ export const environment = {
   defaultLocation: [61.05871, 28.18871],
   feedbackCategoryLevels: ['group', 'description', 'service_code'] as const,
   jurisdiction: 'Lappeenranta',
-  locale: 'en',
   privacyPolicyUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/PrivacyPolicy',
   production: true,
   radarApiKey: 'prj_live_pk_9d0ccb56941b0edaab1da1076c238b7798b959a1',
@@ -12,6 +11,7 @@ export const environment = {
   serviceApiJurisdictionId: 'citizenapp',
   serviceApiUrl: 'https://kartta.lappeenranta.fi/efeedback/api/georeport/6aika',
   streetAiApiJurisdictionId: 'lappeenranta',
+  streetAiApiKey: 'MqWGlachcv7qXUuaxa69Y3mR0dI5E7fna0YHURQY',
   streetAiApiUrl: 'https://external.streetai.net/api/v1',
   termsOfUseUrl: 'https://epalvelu.lappeenranta.fi/eFeedback/fi/TermsOfUse',
 };
