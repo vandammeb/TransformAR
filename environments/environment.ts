@@ -13,5 +13,6 @@ export const environment = {
   streetAiApiJurisdictionId: 'lappeenranta',
   streetAiApiKey: 'MqWGlachcv7qXUuaxa69Y3mR0dI5E7fna0YHURQY',
   streetAiApiUrl: 'https://external.streetai.net/api/v1',
+  streetAiUploadUrl: 'https://opendata.streetai.net/uploads',
   termsOfUseUrl: 'https://kartta.lappeenranta.fi/eFeedback/fi/TermsOfUse',
 };
